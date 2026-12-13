@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Paul and Sofia//Wedding//EN
+BEGIN:VEVENT
+UID:paul-sofia-cebu-20270319@wedding.local
+DTSTAMP:20261213T000000Z
+DTSTART:20270319T050000Z
+SUMMARY:Paul and Sofia’s Wedding
+LOCATION:Archdiocesan Shrine of St. Therese of the Child Jesus\, Edison St\,
+  Cebu City
+DESCRIPTION:Reception to follow at Waterfront Cebu City Hotel and Casino.
+END:VEVENT
+END:VCALENDAR

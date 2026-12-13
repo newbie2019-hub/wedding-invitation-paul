@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 150" fill="none" stroke="#ad783e" stroke-width="1.15">
+  <defs>
+    <g id="bough">
+      <path d="M9 118V87C9 42 42 9 87 9h57M23 23Q62 50 103 24T147 21"/>
+      <path d="M57 35C90 38 75 67 66 53Q63 47 69 48M84 33q16-2 21 9"/>
+      <g fill="#c89754" stroke="none">
+        <path d="M38 31Q39 15 22 11q3 13 16 20M54 34Q58 23 47 13Q45 24 54 34M83 32Q90 18 105 16Q98 28 83 32M93 30Q105 40 120 31Q105 27 93 30"/>
+        <path d="M6 6Q20 10 23 23Q10 20 6 6M126 9l8-3 8 3-8 3z"/>
+        <circle cx="105" cy="42" r="2.4"/><circle cx="145" cy="20" r="2"/>
+      </g>
+    </g>
+  </defs>
+  <use href="#bough"/><use href="#bough" transform="matrix(0 1 1 0 0 0)"/>
+  <path fill="#be8844" d="M33 33Q53 49 59 49Q49 53 49 59Q49 53 33 33"/>
+</svg>
