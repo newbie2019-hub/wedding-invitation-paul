@@ -1,4 +1,4 @@
-:HL["/wedding-invitation-paul/_next/static/css/05733e182840d110.css","style"]
+:HL["/wedding-invitation-paul/_next/static/css/e5446a904efecd4f.css","style"]
 :HL["/wedding-invitation-paul/_next/static/css/44b0a98642984cc7.css","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"KV7g2Os9o2q9WYOPb33hP","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"wQ6lY6G1WHmM3HIUwfei2","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
